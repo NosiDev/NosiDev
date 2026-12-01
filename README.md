@@ -14,6 +14,31 @@
 
 <br/>
 
+<details>
+<summary><b>🎮 Minecraft networks (13)</b></summary>
+
+<br/>
+
+| Network | Role |
+|:--|:--|
+| InfernalMC | Developer • Owner |
+| OlympusPvP | Developer |
+| DixPvP | Developer |
+| CentryHCF | Developer |
+| MininMC | Developer |
+| LivePvP | Developer |
+| ZenithMC | Developer |
+| SharkMC | Developer |
+| MoonWolf | Developer |
+| WaveHCF | Developer |
+| EvilMC | Developer |
+| AtlasMC | Developer |
+| RankedRIP | Developer |
+
+</details>
+
+<br/>
+
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=NosiDev&show_icons=true&theme=dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=3fb950&icon_color=58a6ff&text_color=c9d1d9"/>
 <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=NosiDev&theme=dark&hide_border=true&background=0d1117&ring=3fb950&fire=e3b341&currStreakLabel=c9d1d9"/>
 
